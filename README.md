@@ -6,7 +6,7 @@ problems tht are solved in leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 50 | 22 | 23 | 5 |
+| 51 | 23 | 23 | 5 |
 
 ## Activity
 
@@ -29,14 +29,14 @@ problems tht are solved in leetcode
 | 2026-10-09 | 1 |
 | 2026-10-11 | 1 |
 | 2026-11-02 | 2 |
-| 2026-12-14 | 1 |
+| 2026-12-14 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 42% |
-| String | 14 | 28% |
+| Array | 22 | 43% |
+| String | 15 | 29% |
 | Hash Table | 12 | 24% |
 | Linked List | 10 | 20% |
 | Sorting | 10 | 20% |
@@ -50,7 +50,7 @@ problems tht are solved in leetcode
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 21 |
+| [Array](Topics/array/) | 22 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
@@ -91,8 +91,9 @@ problems tht are solved in leetcode
 | [Sorting](Topics/sorting/) | 10 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 9 |
-| [String](Topics/string/) | 14 |
+| [String](Topics/string/) | 15 |
 | [Tree](Topics/tree/) | 3 |
+| [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 10 |
 | [Union-Find](Topics/union-find/) | 2 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 3 |
