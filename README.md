@@ -6,17 +6,16 @@ problems tht are solved in leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 49 | 21 | 23 | 5 |
+| 50 | 22 | 23 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 13 days | 30 |
+| 1 days | 13 days | 31 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-15 | 1 |
 | 2026-09-05 | 1 |
 | 2026-09-06 | 3 |
 | 2026-09-07 | 1 |
@@ -30,13 +29,14 @@ problems tht are solved in leetcode
 | 2026-10-09 | 1 |
 | 2026-10-11 | 1 |
 | 2026-11-02 | 2 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 20 | 41% |
-| String | 14 | 29% |
+| Array | 21 | 42% |
+| String | 14 | 28% |
 | Hash Table | 12 | 24% |
 | Linked List | 10 | 20% |
 | Sorting | 10 | 20% |
@@ -50,7 +50,7 @@ problems tht are solved in leetcode
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 20 |
+| [Array](Topics/array/) | 21 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
@@ -86,6 +86,7 @@ problems tht are solved in leetcode
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
+| [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
