@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T15:26:48.230Z",
+  "updatedAt": "2026-12-15T15:35:57.750Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0705-design-hashset/0705-design-hashset.cpp",
           "sha": "7cf184c72dc7ed432362ba97d245d1756d0aa3b5",
           "lastSyncedAt": "2026-12-15T15:26:48.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "706",
+      "title": "Design HashMap",
+      "slug": "design-hashmap",
+      "problemName": "0706-design-hashmap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashmap/",
+      "folderPath": "0706-design-hashmap/",
+      "readmePath": "0706-design-hashmap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0706-design-hashmap.cpp",
+          "path": "0706-design-hashmap/0706-design-hashmap.cpp",
+          "sha": "ddf3103c89022caf76a4a777b09d2ca0d7d46e07",
+          "lastSyncedAt": "2026-12-15T15:35:57.750Z"
         }
       ]
     },
