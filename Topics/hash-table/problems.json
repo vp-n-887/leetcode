@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "hash-table",
-    "name": "Hash Table"
+    "name": "Hash Table",
+    "tagId": "6"
   },
-  "updatedAt": "2026-10-06T16:56:15.264Z",
+  "updatedAt": "2026-12-15T13:32:11.766Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,6 +104,26 @@
           "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.c",
           "sha": "ddd07df515019155af9248b3ce986a0e9c7636d6",
           "lastSyncedAt": "2026-10-06T16:54:59.143Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "0169-majority-element/0169-majority-element.cpp",
+          "sha": "f018f72a43a97125763b5cae8bb33a956517ffa3",
+          "lastSyncedAt": "2026-12-15T13:32:11.766Z"
         }
       ]
     },
