@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T13:32:11.766Z",
+  "updatedAt": "2026-12-15T15:26:18.393Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "sha": "d55f6b011163c9d9d1c2e0a855ebdb60c73779fa",
           "lastSyncedAt": "2026-11-02T17:37:32.680Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0705-design-hashset.cpp",
+          "path": "0705-design-hashset/0705-design-hashset.cpp",
+          "sha": "7cf184c72dc7ed432362ba97d245d1756d0aa3b5",
+          "lastSyncedAt": "2026-12-15T15:26:18.393Z"
         }
       ]
     },
