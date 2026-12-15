@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T15:26:18.393Z",
+  "updatedAt": "2026-12-15T15:26:48.230Z",
   "problems": [
     {
       "frontendId": "1",
@@ -283,7 +283,7 @@
           "filename": "0705-design-hashset.cpp",
           "path": "0705-design-hashset/0705-design-hashset.cpp",
           "sha": "7cf184c72dc7ed432362ba97d245d1756d0aa3b5",
-          "lastSyncedAt": "2026-12-15T15:26:18.393Z"
+          "lastSyncedAt": "2026-12-15T15:26:48.230Z"
         }
       ]
     },
