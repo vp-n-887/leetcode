@@ -6,7 +6,7 @@ problems tht are solved in leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 54 | 26 | 23 | 5 |
+| 55 | 26 | 24 | 5 |
 
 ## Activity
 
@@ -29,19 +29,19 @@ problems tht are solved in leetcode
 | 2026-10-11 | 1 |
 | 2026-11-02 | 2 |
 | 2026-12-14 | 2 |
-| 2026-12-15 | 3 |
+| 2026-12-15 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 25 | 46% |
-| Hash Table | 15 | 28% |
-| String | 15 | 28% |
+| Array | 26 | 47% |
+| Hash Table | 15 | 27% |
+| String | 15 | 27% |
 | Linked List | 12 | 22% |
-| Sorting | 11 | 20% |
-| Two Pointers | 10 | 19% |
-| Stack | 9 | 17% |
+| Sorting | 12 | 22% |
+| Two Pointers | 10 | 18% |
+| Stack | 9 | 16% |
 | Bracket Sequences | 6 | 11% |
 | Dynamic Programming | 6 | 11% |
 | Math | 6 | 11% |
@@ -50,8 +50,8 @@ problems tht are solved in leetcode
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 25 |
-| [Backtracking](Topics/backtracking/) | 2 |
+| [Array](Topics/array/) | 26 |
+| [backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
@@ -59,12 +59,13 @@ problems tht are solved in leetcode
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 4 |
-| [Bucket Sort](Topics/bucket-sort/) | 1 |
+| [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 2 |
+| [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Design](Topics/design/) | 3 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
@@ -74,11 +75,11 @@ problems tht are solved in leetcode
 | [Hash Function](Topics/hash-function/) | 2 |
 | [Hash Table](Topics/hash-table/) | 15 |
 | [Heap](Topics/heap/) | 0 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Linked List](Topics/linked-list/) | 12 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 1 |
-| [Merge Sort](Topics/merge-sort/) | 1 |
+| [Merge Sort](Topics/merge-sort/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 3 |
 | [Nim Game](Topics/nim-game/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
@@ -86,11 +87,12 @@ problems tht are solved in leetcode
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quickselect](Topics/quickselect/) | 1 |
+| [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 11 |
+| [Sorting](Topics/sorting/) | 12 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 9 |
 | [String](Topics/string/) | 15 |
