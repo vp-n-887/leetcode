@@ -6,7 +6,7 @@ problems tht are solved in leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 52 | 24 | 23 | 5 |
+| 53 | 25 | 23 | 5 |
 
 ## Activity
 
@@ -29,28 +29,28 @@ problems tht are solved in leetcode
 | 2026-10-11 | 1 |
 | 2026-11-02 | 2 |
 | 2026-12-14 | 2 |
-| 2026-12-15 | 1 |
+| 2026-12-15 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 44% |
-| String | 15 | 29% |
-| Hash Table | 13 | 25% |
+| Array | 24 | 45% |
+| String | 15 | 28% |
+| Hash Table | 14 | 26% |
+| Linked List | 11 | 21% |
 | Sorting | 11 | 21% |
-| Linked List | 10 | 19% |
 | Two Pointers | 10 | 19% |
 | Stack | 9 | 17% |
-| Bracket Sequences | 6 | 12% |
-| Dynamic Programming | 6 | 12% |
-| Math | 6 | 12% |
+| Bracket Sequences | 6 | 11% |
+| Dynamic Programming | 6 | 11% |
+| Math | 6 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 23 |
+| [Array](Topics/array/) | 24 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
@@ -63,7 +63,7 @@ problems tht are solved in leetcode
 | [Counting](Topics/counting/) | 2 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
-| [Design](Topics/design/) | 1 |
+| [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 1 |
@@ -71,10 +71,11 @@ problems tht are solved in leetcode
 | [Game Theory](Topics/game-theory/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 13 |
+| [Hash Function](Topics/hash-function/) | 1 |
+| [Hash Table](Topics/hash-table/) | 14 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
-| [Linked List](Topics/linked-list/) | 10 |
+| [Linked List](Topics/linked-list/) | 11 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
