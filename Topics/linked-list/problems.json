@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "linked-list",
-    "name": "Linked List"
+    "name": "Linked List",
+    "tagId": "7"
   },
-  "updatedAt": "2026-10-06T16:56:56.880Z",
+  "updatedAt": "2026-12-15T15:26:18.393Z",
   "problems": [
     {
       "frontendId": "21",
@@ -183,6 +184,26 @@
           "path": "0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.c",
           "sha": "0ef31cf00b755bf6feeb263faa10db8908666ea1",
           "lastSyncedAt": "2026-10-06T16:54:04.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0705-design-hashset.cpp",
+          "path": "0705-design-hashset/0705-design-hashset.cpp",
+          "sha": "7cf184c72dc7ed432362ba97d245d1756d0aa3b5",
+          "lastSyncedAt": "2026-12-15T15:26:18.393Z"
         }
       ]
     },
