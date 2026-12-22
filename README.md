@@ -6,17 +6,16 @@ problems tht are solved in leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 55 | 26 | 24 | 5 |
+| 56 | 27 | 24 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 13 days | 32 |
+| 1 days | 13 days | 33 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-06 | 3 |
 | 2026-09-07 | 1 |
 | 2026-09-10 | 1 |
 | 2026-09-21 | 1 |
@@ -30,18 +29,19 @@ problems tht are solved in leetcode
 | 2026-11-02 | 2 |
 | 2026-12-14 | 2 |
 | 2026-12-15 | 4 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 26 | 47% |
+| Array | 27 | 48% |
 | Hash Table | 15 | 27% |
 | String | 15 | 27% |
-| Linked List | 12 | 22% |
-| Sorting | 12 | 22% |
+| Linked List | 12 | 21% |
+| Sorting | 12 | 21% |
+| Stack | 10 | 18% |
 | Two Pointers | 10 | 18% |
-| Stack | 9 | 16% |
 | Bracket Sequences | 6 | 11% |
 | Dynamic Programming | 6 | 11% |
 | Math | 6 | 11% |
@@ -50,8 +50,8 @@ problems tht are solved in leetcode
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 26 |
-| [backtracking](Topics/backtracking/) | 0 |
+| [Array](Topics/array/) | 27 |
+| [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
@@ -90,11 +90,11 @@ problems tht are solved in leetcode
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 12 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
-| [Stack](Topics/stack/) | 9 |
+| [Stack](Topics/stack/) | 10 |
 | [String](Topics/string/) | 15 |
 | [Tree](Topics/tree/) | 3 |
 | [Trie](Topics/trie/) | 1 |
