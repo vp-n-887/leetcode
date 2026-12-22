@@ -6,17 +6,16 @@ problems tht are solved in leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 56 | 27 | 24 | 5 |
+| 57 | 27 | 25 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 13 days | 33 |
+| 2 days | 13 days | 34 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-07 | 1 |
 | 2026-09-10 | 1 |
 | 2026-09-21 | 1 |
 | 2026-09-23 | 1 |
@@ -30,14 +29,15 @@ problems tht are solved in leetcode
 | 2026-12-14 | 2 |
 | 2026-12-15 | 4 |
 | 2026-12-22 | 1 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 48% |
-| Hash Table | 15 | 27% |
-| String | 15 | 27% |
+| Array | 28 | 49% |
+| Hash Table | 15 | 26% |
+| String | 15 | 26% |
 | Linked List | 12 | 21% |
 | Sorting | 12 | 21% |
 | Stack | 10 | 18% |
@@ -50,7 +50,7 @@ problems tht are solved in leetcode
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 27 |
+| [Array](Topics/array/) | 28 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
@@ -85,7 +85,7 @@ problems tht are solved in leetcode
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
