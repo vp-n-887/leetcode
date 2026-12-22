@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T18:34:43.236Z",
+  "updatedAt": "2026-12-22T18:37:16.266Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0238-product-of-array-except-self.cpp",
           "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.cpp",
           "sha": "112011aaf4f777ebc42c1e6f1a03e5d617def143",
-          "lastSyncedAt": "2026-12-22T18:34:43.236Z"
+          "lastSyncedAt": "2026-12-22T18:37:16.266Z"
         }
       ]
     },
