@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T06:44:11.093Z",
+  "updatedAt": "2027-01-01T07:20:52.182Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0015-3sum/0015-3sum.cpp",
           "sha": "8ff7f5311a08134cfc5145d23a6fc59f8960c6f6",
           "lastSyncedAt": "2027-01-01T06:44:11.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "18",
+      "title": "4Sum",
+      "slug": "4sum",
+      "problemName": "0018-4sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/4sum/",
+      "folderPath": "0018-4sum/",
+      "readmePath": "0018-4sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0018-4sum.cpp",
+          "path": "0018-4sum/0018-4sum.cpp",
+          "sha": "6aabf87b42e8f24f2f6cd205f81a3749c6371df6",
+          "lastSyncedAt": "2027-01-01T07:20:52.182Z"
         }
       ]
     },
