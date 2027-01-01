@@ -6,7 +6,7 @@ problems tht are solved in leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 58 | 27 | 26 | 5 |
+| 59 | 27 | 27 | 5 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ problems tht are solved in leetcode
 | 2026-12-15 | 4 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 50% |
-| Hash Table | 15 | 26% |
-| String | 15 | 26% |
-| Sorting | 13 | 22% |
-| Linked List | 12 | 21% |
-| Two Pointers | 11 | 19% |
+| Array | 30 | 51% |
+| Hash Table | 15 | 25% |
+| String | 15 | 25% |
+| Sorting | 14 | 24% |
+| Linked List | 12 | 20% |
+| Two Pointers | 12 | 20% |
 | Stack | 10 | 17% |
 | Bracket Sequences | 6 | 10% |
 | Dynamic Programming | 6 | 10% |
@@ -50,7 +50,7 @@ problems tht are solved in leetcode
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 29 |
+| [Array](Topics/array/) | 30 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
@@ -92,13 +92,13 @@ problems tht are solved in leetcode
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 13 |
+| [Sorting](Topics/sorting/) | 14 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 10 |
 | [String](Topics/string/) | 15 |
 | [Tree](Topics/tree/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 11 |
+| [Two Pointers](Topics/two-pointers/) | 12 |
 | [Union-Find](Topics/union-find/) | 2 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 3 |
 <!---LeetHub Summary End-->
