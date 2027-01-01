@@ -2,10 +2,31 @@
   "version": 1,
   "topic": {
     "slug": "two-pointers",
-    "name": "Two Pointers"
+    "name": "Two Pointers",
+    "tagId": "9"
   },
-  "updatedAt": "2026-10-06T16:57:17.133Z",
+  "updatedAt": "2027-01-01T06:44:11.093Z",
   "problems": [
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "0015-3sum/",
+      "readmePath": "0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0015-3sum.cpp",
+          "path": "0015-3sum/0015-3sum.cpp",
+          "sha": "8ff7f5311a08134cfc5145d23a6fc59f8960c6f6",
+          "lastSyncedAt": "2027-01-01T06:44:11.093Z"
+        }
+      ]
+    },
     {
       "frontendId": "27",
       "title": "Remove Element",
